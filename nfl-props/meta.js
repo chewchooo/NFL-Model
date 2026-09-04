@@ -1,0 +1,1 @@
+window.NFL_EDGE_META={"generated":"2026-12-05T07:05:03+00:00","season":2026,"week":13,"counts":{"games":14,"offense":390,"defense":326,"plays":80007,"participation":45184},"depth_charts_as_of":"2026-12-01T07:01:09Z","injuries_as_of":"2026-12-05T07:05:03+00:00"};
